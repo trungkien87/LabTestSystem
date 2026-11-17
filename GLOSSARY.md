@@ -218,5 +218,13 @@ Cấp bậc của người dùng trong Department: Manager, Engineer, Leader ho�
 _Avoid_: Position (dành cho vị trí trên Rack), Role (dành cho tập quyền), OP, công nhân
 
 **Role**:
-Tập quyền thao tác trong hệ thống, do quản trị viên tạo và tuỳ biến, rồi gán cho người dùng; quyền của người dùng chỉ do Role quyết định.
+Tập Permission, do quản trị viên tạo và tuỳ biến, rồi gán cho người dùng; một người dùng có thể giữ nhiều Role và có mọi Permission của các Role đó cộng lại. Role Admin đi kèm hệ thống, không xoá và không bớt Permission được.
 _Avoid_: quyền, nhóm quyền, permission group, Job Level (khi muốn nói Role)
+
+**Permission**:
+Một thao tác có tên được phép làm trong hệ thống, lấy từ danh mục cố định do hệ thống định nghĩa: xem, thêm, sửa, xoá một loại dữ liệu, hoặc một thao tác nghiệp vụ riêng như Huỷ Request, Chốt NG, Verify Abnormal. Chỉ cho phép, không có Permission cấm.
+_Avoid_: quyền (đứng một mình), right, chức năng (khi muốn nói Permission)
+
+**Data Scope**:
+Phạm vi dữ liệu người dùng được thao tác, theo hai chiều: Laboratory Location và Production Process.
+_Avoid_: phân quyền theo phòng ban, phạm vi Department, Stage scope
