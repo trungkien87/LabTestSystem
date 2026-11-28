@@ -1,0 +1,51 @@
+# Trang 1: phạm vi, tần suất review, training, danh sách attach (sheet `1(EN)`)
+
+Nguồn: `OPC-PE-FPC1-0003_VN-SPC_for_chemical_document_Rev002_EN_VN_.xlsx` (Doc code OPC-PE-FPC1-0003, Rev.002, Effect. Date 2026-07-30), sheet `1(EN)`. Chuyển nguyên trạng, không sửa nội dung.
+
+- `A1` SEEV; `E1` SEI ELECTRONIC COMPONENTS (VIETNAM), LTD.; `M1` Code; `N1` :; `O1` OPC-PE-FPC1-0003
+- `E2` PROCESS ENGINEERING; `M2` Rev.; `N2` :; `O2` 002; `R2` 002
+- `E3` Control quality,chemical concentration by chart (Trend chart, SPC); `M3` Effect. Date; `N3` :; `O3` 2026-07-30; `R3` 2026-07-30
+- `M4` Page No.; `N4` :; `O4` 1/8
+- `A5` Prepared by; `E5` Reviewed by; `M5` Approved by
+- `A9` Nguyễn Quang Minh; `E9` Vũ Trung Hiếu; `I9` Bùi Đức Hiếu; `M9` Mr. Yamamoto Kohei
+- `A11` Document type
+- `F12` Office document; `K12` Production document
+- `A13` 1. Application range
+- `B14` This document was applied to instruct control quality of product such as: Circuit width, Copper plating, Gold plating thickness…., defect rate such as E-check, AOI,….. and chemical concentration by trend chart and SPC. <br>It can see easily the tendency of actual process situation and can improvement as soon asposible to reduce loss.
+- `A16` 2. Content
+- `B17` 1.Definitions chart type and application range
+- `B18` 2.Rule to control for each chart type
+- `B19` 3.Treatment for each case
+- `A20` 3. Review and renew the criteria Frequency as below
+- `B21` Kind of chart; `F21` Content; `L21` Review Frequency; `N21` Renew UCL Frequency
+- `B22` Trend chart; `F22` Quality in process; `L22` Everyday; `N22` Yearly
+- `B23` SPC; `F23` Chemical, defect rate, Quality in process; `N23` Monthly
+- `A25` 4. Training content
+- `B26` Purpose: training for Engineer and operator understand: What is SPC and how to treatment for each case
+- `B27` Frequency: 6months/time or when update new
+- `B28` Detail as  below:; `N28` O; `O28` Need
+- `N29` X; `O29` No need
+- `B30` Training Content; `I30` Doc. Section; `L30` Engineer; `N30` Operator
+- `B31` 1. Definitions chart type and application range; `I31` Section 7; `L31` O; `N31` O
+- `B32` 2. SPC rule; `I32` Section 7.1; `L32` O; `N32` X
+- `B33` 3. Definitions the name for each parameter in the chart and calculate formula; `I33` Section 7.2; `L33` O; `N33` X
+- `B34` 4. Process Treatment flow chart for SPC control (OCAP); `I34` Section 8; `L34` O; `N34` O
+- `A36` 5. List of attach file
+- `B37` 1. Trend chart format; `N37` OPC- PE- FPC1- 0003- 001
+- `B38` 2. I-MR (X-MR), X-bar chart format; `N38` OPC- PE- FPC1- 0003- 002
+- `B39` 3. List up abnormal point of chart format; `N39` OPC- PE- FPC1- 0003- 003
+- `B40` 4. Format for update criteria for UCL, LCL; `N40` OPC- PE- FPC1- 0003- 004
+- `B41` 5. Schedule to control  update criterial for Target adjust, UCL, LCL; `N41` OPC- PE- FPC1- 0003- 005
+- `B42` 6. P Chart format; `N42` OPC- PE- FPC1- 0003- 006
+- `B43` 7. Process Capability Analysis List format; `N43` OPC- PE- FPC1- 0003- 007
+- `B44` 8. X-Bar&R chart format; `N44` OPC- PE- FPC1- 0003- 008
+- `B45` 9. Form record review X-Bar R for Etching process; `N45` OPC- PE- FPC1- 0003- 009
+- `B46` 10. List up proess control quality/defect rate by SPC/X-MR/I-MR; `N46` OPC- PE- FPC1- 0003- 010
+- `B47` 11. Format for updating UCL P-Chart; `N47` OPC- PE- FPC1- 0003- 011
+- `B48` 12. Check sheet record when SPC issue; `N48` OPC- PE- FPC1- 0003- 012
+- `B49` 13. FACA REPORT; `N49` OPC- PE- FPC1- 0003- 013
+- `B50` 14. Failure analysis/ Root Cause procedure for P-chart; `N50` OPC- PE- FPC1- 0003- 014
+- `B51` 15. List rule control for SPC chemical concentration; `N51` OPC- PE- FPC1- 0003- 015
+- `B52` 16. List summary results for Maverick lot; `N52` OPC- PE- FPC1- 0003- 016
+- `A54` 6. Detail content
+- `B55` Please refer to next page
