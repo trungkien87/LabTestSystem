@@ -20,11 +20,31 @@ Bản chụp tháng 10 (KB + User Guide Rev01) nằm riêng ở [../maker-demo/]
 
 Phiên bản nằm trong tên file gốc là ngày (`20261124`, `20261111`) hoặc `MMDD` (`1113`, `1114`) do maker đặt; các file User Guide không ghi phiên bản.
 
+### Đợt 2: nhận 2026-11-28 (cùng ngày, sau đợt 1)
+
+| Thư mục | File gốc (tên gốc, bỏ tiền tố id của lần upload) | Nội dung | Byte | Số sheet | Ảnh bị lược | sha256 |
+|---|---|---|---:|---:|---:|---|
+| [SEEV-SSG_TestCase_Lab_Test_20261123/](SEEV-SSG_TestCase_Lab_Test_20261123/01-summary.md) | `SEEV-SSG_TestCase_Lab_Test_20261123.xlsx` | Test case, bản cũ nhất trong chuỗi | 17 976 842 | 14 | 396 | `2129a3c9d7c04e92061f506d436a27a1582159db4862e9a195bd87e070083209` |
+| [SEEV-SSG_TestCase_Lab_Test_20261125/](SEEV-SSG_TestCase_Lab_Test_20261125/01-summary.md) | `SEEV-SSG_TestCase_Lab_Test_20261125.xlsx` | Test case, thêm ca Xoá và Lịch sử cho Nội dung IPQC; điền kết quả cho ca Sao chép | 24 354 538 | 14 | 493 | `ae9091a30325409d7cfc391fa0f3263c2121d5e40004ba7d416232612b6ae502` |
+| [SEEV-SSG_TestCase_Lab_Test_20261126/](SEEV-SSG_TestCase_Lab_Test_20261126/01-summary.md) | `SEEV-SSG_TestCase_Lab_Test_20261126.xlsx` | Test case, thêm sheet `F1_Rack` (Quản lý Tủ, Sơ đồ Tủ Rack); bản mới nhất | 24 362 607 | 15 | 493 | `b4eababcc2d673cdf28f375486fa61c8a72c593028bdc58e052b62d1e050e5a9` |
+| [Lab_Test_Bug_Note/](Lab_Test_Bug_Note/01-summary.md) | `Lab_Test_Bug_Note.xlsx` (ngày cập nhật ghi trong file: 2026-11-27) | Danh sách bug và yêu cầu thay đổi của tester maker: 19 bug, danh mục giá trị cho Loại, Trạng thái, Mức độ | 1 184 773 | 3 | 22 | `255ad6d2c4e6247e662af8a0f92460e18b6c68c540e0e68653cafd2ca943ee3e` |
+
+### Chuỗi phiên bản test case
+
+Cùng một workbook, bốn bản. Mã trong tên file là ngày do maker đặt. Bản 20261124 thuộc đợt 1. Bản 20261123 nhận sau bản 20261124.
+
+| Bản | Thư mục | Sheet | Thay đổi so với bản liền trước (đã đối chiếu theo mã ca và tên ca) |
+|---|---|---|---|
+| 20261123 | `SEEV-SSG_TestCase_Lab_Test_20261123/` | 14 | Bản cũ nhất |
+| 20261124 | `SEEV-SSG_TestCase_Lab_Test_20261124/` | 14 | Sheet `G1_IPQC_Content` được mở rộng và đánh số lại |
+| 20261125 | `SEEV-SSG_TestCase_Lab_Test_20261125/` | 14 | Thêm 22 ca Nội dung IPQC (Xoá, Lịch sử) và 1 ca Khu vực đo; 9 ca Sao chép chuyển sang PASS; bỏ 2 ca (`E9_026`, `G1_094`) |
+| 20261126 | `SEEV-SSG_TestCase_Lab_Test_20261126/` | 15 | Thêm sheet `F1_Rack` (76 ca) và bốn module Cài đặt hệ thống, tám module Cấu hình IPQC theo Kiểu LogType vào `Summary` |
+
 ## Cách chuyển đổi và giới hạn
 
 - **Excel:** mỗi sheet một file `NN-<tên-sheet>.md`, đánh số theo thứ tự sheet. Giữ giá trị ô (kết quả công thức, không giữ công thức), xuống dòng trong ô ghi thành `<br>`. Mất: định dạng, màu ô, ô gộp, comment.
 - **Word:** một file `content.md`. Giữ tiêu đề, đoạn, bảng. Ảnh ghi bằng `[ảnh]` đúng vị trí.
-- **Ảnh không được đưa vào repo** (tổng 1 350 ảnh, các file gốc 62 MB). Mọi kết luận dựa vào ảnh phải ghi rõ "chưa xem ảnh". Cần đối chiếu giao diện thì mở file gốc hoặc xin chủ dự án export ảnh riêng.
+- **Ảnh không được đưa vào repo** (đợt 1: 1 350 ảnh, 62 MB; đợt 2: thêm 1 404 ảnh, 68 MB). Mọi kết luận dựa vào ảnh phải ghi rõ "chưa xem ảnh". Cần đối chiếu giao diện thì mở file gốc hoặc xin chủ dự án export ảnh riêng.
 - Một số sheet là **bản sao hoặc mẫu của maker**, giữ nguyên để đối chiếu, không coi là nội dung thật:
   - `TestCase/05-d2-user.md` và `TestCase/14-format.md` chứa test case của màn Máy (mã `E2_*`), không phải của màn Người dùng.
   - `LogicLog/14-peeling-strengh.md` không khai báo nội dung đo và lặp lại mô tả của Stiffener test.
@@ -32,6 +52,6 @@ Phiên bản nằm trong tên file gốc là ngày (`20261124`, `20261111`) ho�
 ## Cách thêm đợt mới
 
 1. Chuyển file thành thư mục mới cùng quy ước trên, **một commit riêng** cho mỗi đợt.
-2. Thêm mục `### Đợt n: nhận <ngày>` ở trên với đủ cột, kèm sha256 của file gốc. File gốc cùng tên nhưng sha256 khác là bản mới: chuyển lại vào cùng thư mục để `git diff` thấy thay đổi, ghi sha256 cũ vào bảng "Bản đã thay".
+2. Thêm mục `### Đợt n: nhận <ngày>` ở trên (và dòng vào bảng Chuỗi phiên bản nếu là bản mới của file đã có) với đủ cột, kèm sha256 của file gốc. File gốc cùng tên nhưng sha256 khác là bản mới: chuyển lại vào cùng thư mục để `git diff` thấy thay đổi, ghi sha256 cũ vào bảng "Bản đã thay".
 3. Cập nhật báo cáo đối chiếu và tăng Rev (xem phần Quy trình cập nhật trong báo cáo).
 4. Thêm một dòng vào bảng trong [docs/source/README.md](../README.md).
