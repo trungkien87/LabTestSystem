@@ -31,7 +31,7 @@ Cấu trúc thư mục của phòng đo giữ nguyên: `1. Raw log` (file thô t
 | `01-vhx/RTR Copper` | 24 CSV, mỗi file một pcs (`1.csv` … `6.csv`) trong `BVH NBS/{DK,DODAY}` và `PTH/{DK,DODAY}` | `4M0024-00144_62449-RR14-OK.xlsx` (báo cáo cross-cut BVH/PTH) | Cùng lot với [readlog-vhx.md](../readlog/readlog-vhx.md). `BVH BS` rỗng |
 | `02-laser-microscope` | `B_Profile.csv`, `B_Plane(Point height).csv` | `Báo cáo đo mạch.xlsx` (báo cáo sản xuất hàng ngày máy Etching) | Nhiều pcs một file |
 | `04-t-king` | `Book1.xlsx` (xuất từ phần mềm máy) | `4M0024-757-CL SAU BOC.xls`; `Format kết quả đo 10 block (CL)-OK.xls` (kèm sheet các bước làm tay) | Một dòng thô chứa nhiều mẫu |
-| `06-roughness-meter` | `4M0024-00367-75528-OK 2 SHIFT-4D-6PT-N0.6.xls` (trùng byte với `RoughnessLogfile.xls`) | `RoughnessReport.xls/.xlsx` (8 form theo số điểm × số pcs), `RoughnessLogfile.xls` | **Nikon** nằm lẫn ở đây: `NikonLog.csv/.xlsx` (log), `NikonReport.xlsx` (báo cáo "CPK Data Sheet") |
+| `06-roughness-meter` | `4M0024-00367-75528-OK 2 SHIFT-4D-6PT-N0.6.xls` (trùng byte với `RoughnessLogfile.xls`) | `RoughnessReport.xls/.xlsx` (7 form theo số điểm × số pcs), `RoughnessLogfile.xls` | **Nikon** nằm lẫn ở đây: `NikonLog.csv/.xlsx` (log), `NikonReport.xlsx` (báo cáo "CPK Data Sheet") |
 | `07-stiffener-test` | `4S0310-00002-1.csv` | `StiffenerTest Report.xlsx` và `4S0310-00002-1.xlsx` (trùng byte với nhau), `ForceGague Report.xlsx` | **Force Gauge** nằm lẫn ở đây, chỉ có báo cáo, chưa có file thô |
 
 ## Cách lưu và những gì bị lược
