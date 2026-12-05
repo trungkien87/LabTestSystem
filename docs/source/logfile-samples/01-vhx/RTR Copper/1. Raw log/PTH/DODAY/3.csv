@@ -1,0 +1,27 @@
+"Title","Plane measurement results data"
+"Date saved","9/10/2026","4:07 AM"
+"Comment",
+"[ Main ]"
+"No.","Measure","Result","Unit"
+"1","2 Points",197.0,"µm"
+"2","2 Points",10.2,"µm"
+"3","2 Points",10.8,"µm"
+"4","2 Points",10.4,"µm"
+"5","2 Points",12.3,"µm"
+"6","2 Points",11.9,"µm"
+"7","Parallel",27.0,"µm"
+"8","Parallel",1.8,"µm"
+"9","Parallel",15.4,"µm"
+"10","Parallel",11.6,"µm"
+"11","Parallel",11.1,"µm"
+,"Count",0,"pcs"
+"[ XY Measure ]"
+,"X",,
+,"Y",,
+,"D",,
+"[ Area ]"
+"No.","Area","Unit","Perimeter","Unit"
+"Total area",0.0,"µm²"
+"Count",0,"pcs"
+"Area ratio",0.00,"%"
+"Total region area",135725.2,"µm²"

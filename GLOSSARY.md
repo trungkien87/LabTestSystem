@@ -61,7 +61,12 @@ Một công đoạn sản xuất, ví dụ `UV Laser`, `R/R Copper`; mỗi Produ
 _Avoid_: Stage, công đoạn (đứng một mình), process (đứng một mình)
 
 **Sample Form**:
-Hình thức của mẫu lấy từ một Production Process: sheet, block, panel hoặc piece.
+Hình thức của mẫu lấy từ một Production Process: Worksheet, block, panel hoặc piece.
+_Avoid_: sheet (dùng Worksheet)
+
+**Sample ID**:
+Mã QR định danh một mẫu vật lý, loại mã theo Sample Form: Worksheet ID (Worksheet), Block ID (block), Panel ID (panel), Flex ID (piece).
+_Avoid_: Piece ID, mã mẫu
 _Avoid_: Sample type, loại mẫu
 
 **Production Machine**:
@@ -77,6 +82,26 @@ Chuỗi Production Process có thứ tự mà một Item code hàng sản xuất
 _Avoid_: Upper route, Lower route, Front process, Back process, Shipping route, process (đứng một mình), routing
 
 ### Đo kiểm
+
+**Request**:
+Yêu cầu đo IPQC cho một Indication number tại một Process Sequence, gồm các Measurement Step, trong đó các Measurement Step dùng chung một mẫu được xếp thứ tự theo Measurement Order; định danh bằng Request No dạng `RYYMMDD_NNNN`, ví dụ `R260710_0001`.
+_Avoid_: Order, Order No, yêu cầu đo (đứng một mình)
+
+**Ad-hoc Request**:
+Loại Request được tạo trực tiếp tại Lab, không phải từ line sản xuất, để đo bổ sung hoặc đo theo tiêu chuẩn đặc biệt; không theo IPQC Spec mà người tạo tự chọn IPQC Content, Piece quantity, Side, điều kiện đo và có thể có Specification Limit; Machine ID và Indication number không bắt buộc.
+_Avoid_: Request đo bổ sung, Request đặc biệt, Extra Request
+
+**Deadline**:
+Mốc thời gian cam kết mà một Request phải có kết quả, tính trọn vòng từ phía sản xuất: chuyển mẫu tới Lab, chờ Equipment và đo; để sản xuất biết khi nào ghép mẫu lại với Lot và chuyển Lot sang công đoạn tiếp theo. Đã đặt thì không trôi theo hàng chờ.
+_Avoid_: Thời hạn (khi muốn nói thời gian dự kiến), Estimated completion (khi muốn nói mốc cam kết)
+
+**Estimated completion**:
+Thời điểm dự kiến một Request có kết quả, ước tính từ hàng chờ thực tế của Equipment; thay đổi theo hàng chờ, chỉ để tham khảo, không sinh cờ.
+_Avoid_: Deadline, ETA
+
+**Overdue**:
+Cờ của một Request đã qua Deadline mà chưa Completed; không phải một trạng thái, Request vẫn giữ trạng thái tiến độ của nó.
+_Avoid_: Delayed, Quá hạn, Trễ hạn (khi dùng như một trạng thái)
 
 **Equipment type**:
 Nhóm phân loại thiết bị đo, ví dụ OMM (Optical Measurement Machine).
@@ -103,15 +128,19 @@ Phòng vật lý có đặt Equipment, nơi mẫu được đo; có thể là ph
 _Avoid_: Measurement Location, Location, vị trí, khu vực đo, "Công đoạn lấy kq", In line, Laboratory (khi muốn nói một phòng đo cụ thể), LAB test, LAB, Laboratary
 
 **Measurement Step**:
-Một phép đo trong chuỗi đo tuần tự mà cùng một mẫu lần lượt đi qua; ứng với đúng một IPQC Content. Thứ tự các Measurement Step do Measurement Order quy định.
+Một phép đo của một Request, ứng với đúng một IPQC Content; hoặc độc lập, hoặc nằm trong một Measurement Order khi cùng một mẫu lần lượt đi qua nhiều phép đo.
 _Avoid_: Sequence, Seq (dành cho Process Sequence), route (dành cho Route), bước (đứng một mình), measurement route
 
 **Step No**:
-Số thứ tự của một Measurement Step trong chuỗi đo, bắt đầu từ 1, ví dụ 1, 2, 3.
+Số thứ tự của một Measurement Step trong một Measurement Order, bắt đầu từ 1, ví dụ 1, 2, 3; Measurement Step độc lập không có Step No.
 _Avoid_: Sequence No, Seq No, thứ tự bước
 
+**Measurement Attempt**:
+Một lần đo của một Measurement Step, sinh ra khi file kết quả được đọc hợp lệ; đánh số 1, 2, 3… trong Measurement Step. Khi Measurement Step đo xong, Judgement của nó là Judgement của Measurement Attempt cuối cùng; các lần trước vẫn được giữ.
+_Avoid_: lần đo (đứng một mình), Retry, Re-measure count
+
 **Measurement Order**:
-Thứ tự đo các IPQC Content của một IPQC Spec, gán Step No cho từng Measurement Step; mỗi IPQC Spec có đúng một Measurement Order, khai riêng với IPQC Spec và chỉ sắp xếp các IPQC Content đã có trong IPQC Spec đó.
+Thứ tự đo một nhóm IPQC Content của một IPQC Spec được đo lần lượt trên cùng một mẫu, gán Step No cho từng Measurement Step; tuỳ chọn: một IPQC Spec có không, một hoặc nhiều Measurement Order, mỗi IPQC Content thuộc tối đa một Measurement Order; khai riêng với IPQC Spec và chỉ sắp xếp các IPQC Content đã có trong IPQC Spec đó.
 _Avoid_: Measurement Sequence, measurement route, measurement flow, thứ tự đo (đứng một mình)
 
 ### Tiêu chuẩn và đánh giá
@@ -121,7 +150,7 @@ In-Process Quality Control Content: một nội dung kiểm soát chất lượn
 _Avoid_: hạng mục đo, chỉ tiêu (đứng một mình), Nội dung IPQC
 
 **IPQC Spec**:
-Bộ khai báo đo của một sản phẩm tại một Process Sequence: Unit, các IPQC Content cần đo, và với mỗi IPQC Content là Side, Piece quantity, Measurement points per piece, Specification Limit và Control Limit. Có hai biến thể: Common dùng chung cho các Item code cùng Item name và cùng Route, Individual chỉ cho một Item code.
+Bộ khai báo đo của một sản phẩm tại một Process Sequence: Unit, các IPQC Content cần đo, và với mỗi IPQC Content là Side, Piece quantity, Measurement points per piece, Specification Limit và Control Limit. Có hai biến thể: Common dùng chung cho các Item code cùng Item name và cùng Route, Individual chỉ cho một Item code. Individual là bản sao đầy đủ tách khỏi Common lúc chuyển, nên sửa Common không ảnh hưởng Item code đã Individual. Không có version và không xoá được, chỉ Deactivate.
 _Avoid_: Spec (đứng một mình), Standard, bộ tiêu chuẩn
 
 **Unit**:
@@ -148,9 +177,35 @@ _Avoid_: Spec (khi muốn nói giới hạn), tiêu chuẩn, X Spec
 Giới hạn thống kê của quá trình, gồm LCL, Center line và UCL; khai cho biểu đồ X, biểu đồ R hoặc cả hai; X là trung bình (X̄) mọi giá trị đo của một Request cho một IPQC Content, R là max − min của các giá trị đó, tính riêng cho Side A và Side B nếu IPQC Content đo cả hai mặt; khai riêng cho từng Side; Center line là giá trị trung tâm thống kê, không phải giá trị mục tiêu; dùng cho SPC rule, cảnh báo sớm trước khi ra NG.
 _Avoid_: giới hạn cảnh báo, R Spec
 
+**Judgement**:
+Kết luận OK hoặc NG so với Specification Limit; NG khi có ít nhất một giá trị đo, ở bất kỳ Side nào, nằm ngoài Specification Limit của Side đó. Có ở ba cấp: Measurement Attempt, Measurement Step khi đã đo xong, và Request (NG ngay khi có một Measurement Step NG, OK chỉ khi mọi Measurement Step OK). Không phải trạng thái tiến độ; lần đọc file kết quả bị lỗi không tạo ra Judgement.
+_Avoid_: Judgment, phán định (đứng một mình), Status NG, Error (khi muốn nói Judgement)
+
 **Result File Mapping**:
 Thiết lập cách đọc dữ liệu từ file kết quả (logfile hoặc template) để lấy giá trị của một IPQC Content trên một Equipment model: vị trí ô, hàng, cột và chiều lấy dữ liệu. Mỗi cặp Equipment model × IPQC Content có đúng một Result File Mapping, dùng chung cho mọi Equipment cùng model ở mọi Laboratory Location.
 _Avoid_: Layout, Bố cục IPQC, Cấu hình IPQC
+
+**SPC Violation**:
+Ghi nhận một SPC rule bị vi phạm bởi một Measurement Step đã đo xong, cho một Side, ví dụ X̄ vượt UCL; luôn được ghi khi IPQC Content có Control Limit, dù có sinh Abnormal hay không.
+_Avoid_: SPC NG, NG SPC, cảnh báo SPC, Out of control (khi muốn nói Judgement NG)
+
+### Abnormal
+
+**Abnormal**:
+Một cảnh báo chất lượng phát sinh từ một Measurement Step đã đo xong có Judgement NG hoặc có SPC Violation được bật theo dõi; mỗi Measurement Step có tối đa một Abnormal, được leader xác nhận rồi gửi sang hệ thống Abnormal Report của Plus A để xử lý hàng.
+_Avoid_: Abnormal report (khi muốn nói bản ghi; Abnormal report là file CSV gửi đi), bất thường, cảnh báo NG
+
+**Abnormal reason**:
+Lý do phát sinh của một Abnormal: Spec NG (vượt Specification Limit), một hoặc nhiều SPC rule, hoặc cả hai.
+_Avoid_: Abnormal type, loại Abnormal
+
+**Abnormal Setting**:
+Tập dòng quy tắc quyết định Spec NG, SPC Violation hoặc Measurement Attempt NG nào được bật hay tắt cảnh báo, theo phạm vi Item name, Item code, IPQC Content và Production Machine; mỗi dòng có hiệu lực chỉ sau khi được người thứ hai phê duyệt.
+_Avoid_: Abnormal config, cài đặt cảnh báo, bật tắt Abnormal
+
+**Project Year**:
+Năm của dự án mà một Item name thuộc về, ví dụ 2026; lấy từ hệ thống sản xuất bên ngoài, không phải ngày tạo Item name.
+_Avoid_: Item name Year, Created date (khi muốn nói năm dự án), năm sản phẩm
 
 ### Tổ chức
 
@@ -163,5 +218,13 @@ Cấp bậc của người dùng trong Department: Manager, Engineer, Leader ho�
 _Avoid_: Position (dành cho vị trí trên Rack), Role (dành cho tập quyền), OP, công nhân
 
 **Role**:
-Tập quyền thao tác trong hệ thống, do quản trị viên tạo và tuỳ biến, rồi gán cho người dùng; quyền của người dùng chỉ do Role quyết định.
+Tập Permission, do quản trị viên tạo và tuỳ biến, rồi gán cho người dùng; một người dùng có thể giữ nhiều Role và có mọi Permission của các Role đó cộng lại. Role Admin đi kèm hệ thống, không xoá và không bớt Permission được.
 _Avoid_: quyền, nhóm quyền, permission group, Job Level (khi muốn nói Role)
+
+**Permission**:
+Một thao tác có tên được phép làm trong hệ thống, lấy từ danh mục cố định do hệ thống định nghĩa: xem, thêm, sửa, xoá một loại dữ liệu, hoặc một thao tác nghiệp vụ riêng như Huỷ Request, Chốt NG, Verify Abnormal. Chỉ cho phép, không có Permission cấm.
+_Avoid_: quyền (đứng một mình), right, chức năng (khi muốn nói Permission)
+
+**Data Scope**:
+Phạm vi dữ liệu người dùng được thao tác, theo hai chiều: Laboratory Location và Production Process.
+_Avoid_: phân quyền theo phòng ban, phạm vi Department, Stage scope

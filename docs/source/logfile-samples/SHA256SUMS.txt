@@ -1,0 +1,98 @@
+# sha256  byte  trạng thái-trong-repo  đường dẫn (tương đối theo thư mục loại thiết bị)
+# Gồm cả file KHÔNG được đưa vào repo (ảnh, file quá lớn) để lần upload sau đối chiếu.
+
+a675d5f2ee738e72fc7c08be6410edae4866f3213aba80fe2f2b1b9d06ce8cac  39290  gốc  01-vhx/RTR Copper/2. Template/4M0024-00144_62449-RR14-OK.xlsx
+----------------------------------------------------------------  0  thư-mục-rỗng  01-vhx/RTR Copper/1. Raw log/BVH BS/DODAY/
+----------------------------------------------------------------  0  thư-mục-rỗng  01-vhx/RTR Copper/1. Raw log/BVH BS/DK/
+f7909996281560aaa7c7db8345fc848930fc4edf1268e9b67345c9e0956f7604  552  gốc  01-vhx/RTR Copper/1. Raw log/BVH NBS/DODAY/1.csv
+5e7c3d2e305a5bd6a7fa1becc6c596cde8f55b8873876076af4fa2664601d1d0  485293  lược-(ảnh/hệ-thống)  01-vhx/RTR Copper/1. Raw log/BVH NBS/DODAY/1.jpg
+6afe30551ee6ea08ce67e1dd6a6c8521349a99c3c2afd422306de6e075dba647  507184  lược-(ảnh/hệ-thống)  01-vhx/RTR Copper/1. Raw log/BVH NBS/DODAY/1S.jpg
+b4fcfb2eebfa02fe5eeb5aa5c9d43c3a488e7635f94cbf85c3f01a7164e5e87d  550  gốc  01-vhx/RTR Copper/1. Raw log/BVH NBS/DODAY/2.csv
+0c3d6e850bfa3082f7b39644f9abd7f508262b5527b95e3593274a2f475cbf13  484526  lược-(ảnh/hệ-thống)  01-vhx/RTR Copper/1. Raw log/BVH NBS/DODAY/2.jpg
+a9210c7638ab5f13db18bdaf1dfa26c3c4e0c4f35594a52a605e2e7abd261db4  505991  lược-(ảnh/hệ-thống)  01-vhx/RTR Copper/1. Raw log/BVH NBS/DODAY/2S.jpg
+7f1fef1d90605aff8f3134b20134d02de677b63fe325eb8a10c7b2708ad1b471  551  gốc  01-vhx/RTR Copper/1. Raw log/BVH NBS/DODAY/3.csv
+50b39564c0d7d5145c74254b381138bd22795e314defcf6c115bc302c8eb79b1  479289  lược-(ảnh/hệ-thống)  01-vhx/RTR Copper/1. Raw log/BVH NBS/DODAY/3.jpg
+de97fbd6fa64ddc50fa1d9228602443da283a1899b438e87f8540c2ab6d7dea9  501159  lược-(ảnh/hệ-thống)  01-vhx/RTR Copper/1. Raw log/BVH NBS/DODAY/3S.jpg
+2344199d0e91d2094972a03c612f9c605e1968dccce0e1b820288d3a38f20f44  550  gốc  01-vhx/RTR Copper/1. Raw log/BVH NBS/DODAY/4.csv
+dd1684f7552615105421acd5a5523c2ee6b80e966c0efe89f1cbd9bed6f4a584  484319  lược-(ảnh/hệ-thống)  01-vhx/RTR Copper/1. Raw log/BVH NBS/DODAY/4.jpg
+37f2b4039685f1471fdca93e356b4aafbcb9ea690b537f1a7073b1b7bd57654c  505915  lược-(ảnh/hệ-thống)  01-vhx/RTR Copper/1. Raw log/BVH NBS/DODAY/4S.jpg
+4a9ac0eda3b012f3168434c2f4615caf37c3f6e566e754d5696c472f77872ee6  552  gốc  01-vhx/RTR Copper/1. Raw log/BVH NBS/DODAY/5.csv
+82ade1d1db9c1805195dfde774efd3d90a1b520473ee742d97b15bac8b0f8dcf  484294  lược-(ảnh/hệ-thống)  01-vhx/RTR Copper/1. Raw log/BVH NBS/DODAY/5.jpg
+870367feaac0b39cd1ae39f5b4031bf9fe6ed0ab5a2ff55b1747fe7345f3c1d0  505696  lược-(ảnh/hệ-thống)  01-vhx/RTR Copper/1. Raw log/BVH NBS/DODAY/5S.jpg
+964c79392062880cbf410cc49afeb3e1c5e24c654f6937e360afbd4186c9ee22  550  gốc  01-vhx/RTR Copper/1. Raw log/BVH NBS/DODAY/6.csv
+9e8afd7a0b7a4ee6f77eac71b70b01469e63ed47f37f5cad3190d6a17e83c2e3  489279  lược-(ảnh/hệ-thống)  01-vhx/RTR Copper/1. Raw log/BVH NBS/DODAY/6.jpg
+ed7dd070910b46431a3df42631332e34a52dec53fcbea5951c19a8b340d7781d  510430  lược-(ảnh/hệ-thống)  01-vhx/RTR Copper/1. Raw log/BVH NBS/DODAY/6S.jpg
+34dc0d7146df395f6feea0472c10838225e00c3fb26a95b53722b9ed35961aaa  12288  lược-(ảnh/hệ-thống)  01-vhx/RTR Copper/1. Raw log/BVH NBS/DODAY/Thumbs.db
+5909df6eff4f242e69a74d6ae9e489c7bed675226615cfdfd0ff07b5b9b984f1  398  gốc  01-vhx/RTR Copper/1. Raw log/BVH NBS/DK/1.csv
+469e7481b30446854f6ce4014a8de3455a35090b577846e01909af1ff1bbffd6  213363  lược-(ảnh/hệ-thống)  01-vhx/RTR Copper/1. Raw log/BVH NBS/DK/1.jpg
+6425c0f64e39456167cf2a39902fd2609f1ab6c662ba9b26003b3b7fed4fd136  218915  lược-(ảnh/hệ-thống)  01-vhx/RTR Copper/1. Raw log/BVH NBS/DK/1S.jpg
+af4dbb75245c922a0c993ca7452d8ecc0d1c5d0cf85913ed760efd2e3b78e607  398  gốc  01-vhx/RTR Copper/1. Raw log/BVH NBS/DK/2.csv
+71282a53517f3e3f7b5d222d731f03ee1da0cd453d371fbe42f1b7874d0682d1  212186  lược-(ảnh/hệ-thống)  01-vhx/RTR Copper/1. Raw log/BVH NBS/DK/2.jpg
+1eccf7074a642c98b7f2da3716770e5f102ae18eb19240e712e673a5e9564f7e  217509  lược-(ảnh/hệ-thống)  01-vhx/RTR Copper/1. Raw log/BVH NBS/DK/2S.jpg
+2e43224fcd49e46c0cddc4406e964d15086d4f75137d6e09187e2d3b6ddc117e  398  gốc  01-vhx/RTR Copper/1. Raw log/BVH NBS/DK/3.csv
+4af6d55b8329fe225fff2fc3ef8c574e8889836de126d2c8f02f3b0a7678e8fd  211374  lược-(ảnh/hệ-thống)  01-vhx/RTR Copper/1. Raw log/BVH NBS/DK/3.jpg
+7035b371005d8182b1af7b80f80d24b0b1239ec8f6643ecaa4d2b14aa8350457  216865  lược-(ảnh/hệ-thống)  01-vhx/RTR Copper/1. Raw log/BVH NBS/DK/3S.jpg
+1683cddd493390641890933d4860ffa4e05b71cc8ea03f3cf62074ac891ee4a3  398  gốc  01-vhx/RTR Copper/1. Raw log/BVH NBS/DK/4.csv
+c5891a612b7effed2ebfa2ea34d690eb191794c0bdfc2da6619fd4d86dccef7d  212852  lược-(ảnh/hệ-thống)  01-vhx/RTR Copper/1. Raw log/BVH NBS/DK/4.jpg
+ca9cad94aae67e1d66c2565a494aa80dd0fd972b4ac6b93f5fcd30f05398cd44  218186  lược-(ảnh/hệ-thống)  01-vhx/RTR Copper/1. Raw log/BVH NBS/DK/4S.jpg
+8c8c429bff5fc47a897e911174ede0a5d0c5bfb164a5165b7961bf0ec4fc8a1f  398  gốc  01-vhx/RTR Copper/1. Raw log/BVH NBS/DK/5.csv
+2b788a8b2387e236aeacc648411a891c758bab5db2cafff1affc32571ed9fe68  209190  lược-(ảnh/hệ-thống)  01-vhx/RTR Copper/1. Raw log/BVH NBS/DK/5.jpg
+87f80bf3c30fb5beafc653057ebc582baad85b764a04728722982c3272ec9793  214794  lược-(ảnh/hệ-thống)  01-vhx/RTR Copper/1. Raw log/BVH NBS/DK/5S.jpg
+12fc0b14ba00c370efd0668f3d6ae8221536c3d6dd29175884e3f7ef10403eb6  398  gốc  01-vhx/RTR Copper/1. Raw log/BVH NBS/DK/6.csv
+710672a28c5d8a8108778b1d073bc0073fa922fcc1c054431f7c003fa4a4b4ac  212266  lược-(ảnh/hệ-thống)  01-vhx/RTR Copper/1. Raw log/BVH NBS/DK/6.jpg
+cb60e6685dea6c4960d433b8f3e2c45be460ab0a288340e288b59da055d990d8  217734  lược-(ảnh/hệ-thống)  01-vhx/RTR Copper/1. Raw log/BVH NBS/DK/6S.jpg
+129fde1e5a45a5458c3d1476e9c6a70a4402a1fc31b3aafae1ca56cdf1bdf862  635  gốc  01-vhx/RTR Copper/1. Raw log/PTH/DODAY/1.csv
+9b1346e50f4d45c5827fb575da4e18c931625ff8ed9a6c66baafc05e3ec39731  318034  lược-(ảnh/hệ-thống)  01-vhx/RTR Copper/1. Raw log/PTH/DODAY/1.jpg
+8cb4e37d5fd47332ccf9a561f114f854b9e3b6227e41c0477a0b1b4cdc082e1c  357773  lược-(ảnh/hệ-thống)  01-vhx/RTR Copper/1. Raw log/PTH/DODAY/1S.jpg
+1804b7f331dff43e0dfd34827bfbd0b1c66147cb8550b45649661681f818cbd9  635  gốc  01-vhx/RTR Copper/1. Raw log/PTH/DODAY/2.csv
+529bb94bb34c83c46ec44ade70c7a5be1ab747506342ca9d65c00ca18124f972  321542  lược-(ảnh/hệ-thống)  01-vhx/RTR Copper/1. Raw log/PTH/DODAY/2.jpg
+6fb2475aa7bb7318e6f9655284b81c8994a7677cf0591e13e7a24f9b4d8af26e  361210  lược-(ảnh/hệ-thống)  01-vhx/RTR Copper/1. Raw log/PTH/DODAY/2S.jpg
+57731fcb6eca402d4cfcc23768646b78e19e4007dfb6edf45064446e739aca97  635  gốc  01-vhx/RTR Copper/1. Raw log/PTH/DODAY/3.csv
+7c6952da082931d58a095aeefd4497d4a861ddb2af51ccaab021a5af355750b3  317005  lược-(ảnh/hệ-thống)  01-vhx/RTR Copper/1. Raw log/PTH/DODAY/3.jpg
+72cad7ebd43277180d94d5febe1797f1943fc258d32464471d841dad1dd63084  356495  lược-(ảnh/hệ-thống)  01-vhx/RTR Copper/1. Raw log/PTH/DODAY/3S.jpg
+f72766d84682abb2dab699dd375260a60ef7d516371892892ae1f3a6bdea6837  634  gốc  01-vhx/RTR Copper/1. Raw log/PTH/DODAY/4.csv
+d20abf358e29256cfcaec82b47799cc6ed93b66d74f0b70c9c2ee0d484e4e8bc  313216  lược-(ảnh/hệ-thống)  01-vhx/RTR Copper/1. Raw log/PTH/DODAY/4.jpg
+d5f5890a0a9f8530cbdfe7c27063447afacb0654822c453a30f29a2369faa380  354980  lược-(ảnh/hệ-thống)  01-vhx/RTR Copper/1. Raw log/PTH/DODAY/4S.jpg
+0a78a6a57e57deb811c10b0b5d9af51628e1c1d82465d4b12aada8d034729ac4  634  gốc  01-vhx/RTR Copper/1. Raw log/PTH/DODAY/5.csv
+4385cf4dc038396be6aa28567689b32a91ce41edc96428836240e3b44b1ea673  320110  lược-(ảnh/hệ-thống)  01-vhx/RTR Copper/1. Raw log/PTH/DODAY/5.jpg
+94793549c07ac4fe860f4cf998f2bd6c81be9165f41549749bf3545f2fc877d5  359351  lược-(ảnh/hệ-thống)  01-vhx/RTR Copper/1. Raw log/PTH/DODAY/5S.jpg
+d4f52b131088c49411dba59ad193ff5a4b0a501261bb62ab2b0191b053aec8b3  634  gốc  01-vhx/RTR Copper/1. Raw log/PTH/DODAY/6.csv
+dee5f995e9b8b577a57710d9f6984bbf6e7793834ab0a45ca44970ef9cc05a9f  320034  lược-(ảnh/hệ-thống)  01-vhx/RTR Copper/1. Raw log/PTH/DODAY/6.jpg
+356f8c2b52bc6596018eecd4fa640f1ac0e8e9d03646fcc5af1eaf869a198a16  361293  lược-(ảnh/hệ-thống)  01-vhx/RTR Copper/1. Raw log/PTH/DODAY/6S.jpg
+01734e647846f135bf1c22aec2a57e286a36bc075ee4c992dc59431030b03ab2  68608  lược-(ảnh/hệ-thống)  01-vhx/RTR Copper/1. Raw log/PTH/DODAY/Thumbs.db
+fa22593eb279d1a282197e5ae7f5cfbb0a7a0764c074ca9da66845764ff1fc7c  376  gốc  01-vhx/RTR Copper/1. Raw log/PTH/DK/1.csv
+cf1f9b0ab7e7e219144b8a43166337347774629bb0606e02ad0c48ac44f96d8d  311325  lược-(ảnh/hệ-thống)  01-vhx/RTR Copper/1. Raw log/PTH/DK/1.jpg
+28daf4c3888ae89f50f7bd8a21f55633ecafbbda7aa1e41e324d933e3ff51614  313472  lược-(ảnh/hệ-thống)  01-vhx/RTR Copper/1. Raw log/PTH/DK/1S.jpg
+3467e76accb67b7f6c9cced0e9c637d1a0e8854d6380c7f0ab17701b301dee59  376  gốc  01-vhx/RTR Copper/1. Raw log/PTH/DK/2.csv
+5c2f7f4623051859d0035c3556f717740cfe13bfed72f6c0319e8ba02ff88737  313972  lược-(ảnh/hệ-thống)  01-vhx/RTR Copper/1. Raw log/PTH/DK/2.jpg
+de5f87d016dda346f9196ac2f01459b4acda0eef0b5a4f47c566a89aa4af7ff9  315959  lược-(ảnh/hệ-thống)  01-vhx/RTR Copper/1. Raw log/PTH/DK/2S.jpg
+0d3af555da8f4b53e2e1279b7ee21e5e06079504272835f8fbe93c670074b83b  376  gốc  01-vhx/RTR Copper/1. Raw log/PTH/DK/3.csv
+3142edcdb3fcd4b0132cc1048bc451221181e6331ef8317f797b86e2229d2e47  312979  lược-(ảnh/hệ-thống)  01-vhx/RTR Copper/1. Raw log/PTH/DK/3.jpg
+a050abca24fdad5ebeb968dfb6de90d755a020951bb7fb2566e38ae4f6f647d1  315293  lược-(ảnh/hệ-thống)  01-vhx/RTR Copper/1. Raw log/PTH/DK/3S.jpg
+8fdd4d31ca6d72e92facee607b8b2b8b02468e38fac9b60fda8c27ef57b54b5d  376  gốc  01-vhx/RTR Copper/1. Raw log/PTH/DK/4.csv
+5afa7db9e494500f8f48ce9b64bd32af77fa9b56992511f8404e887421b5f616  310410  lược-(ảnh/hệ-thống)  01-vhx/RTR Copper/1. Raw log/PTH/DK/4.jpg
+d71a698d2a16780dd6f0ed94e4764c2eea01b8da7878db869b134ca34305b87b  312072  lược-(ảnh/hệ-thống)  01-vhx/RTR Copper/1. Raw log/PTH/DK/4S.jpg
+8fdd4d31ca6d72e92facee607b8b2b8b02468e38fac9b60fda8c27ef57b54b5d  376  gốc  01-vhx/RTR Copper/1. Raw log/PTH/DK/5.csv
+cb2e08534c5b07767826385940ecd66b6e0a54756d9cbedc4635db18b5af17ac  311276  lược-(ảnh/hệ-thống)  01-vhx/RTR Copper/1. Raw log/PTH/DK/5.jpg
+6eb70ba8cecc508335de472307f37362a240a40a0334dca508385201d8877901  313124  lược-(ảnh/hệ-thống)  01-vhx/RTR Copper/1. Raw log/PTH/DK/5S.jpg
+071d786223e394326cb2c018e2f2efbddc0f15af70b8400de1f629f9b9f23140  376  gốc  01-vhx/RTR Copper/1. Raw log/PTH/DK/6.csv
+04e011df72d408affb46fef792d734d535ff6a6941062dcd3c56456ec17d25a9  310984  lược-(ảnh/hệ-thống)  01-vhx/RTR Copper/1. Raw log/PTH/DK/6.jpg
+168533ce42a98f43d57aa975946edc55c25c8aaca216cc26a052d9e0bedf9e81  312723  lược-(ảnh/hệ-thống)  01-vhx/RTR Copper/1. Raw log/PTH/DK/6S.jpg
+7889da0f47d2e7077809679612b64ab98a73be3863b7948a3d1d1f3f26a9094c  9216  lược-(ảnh/hệ-thống)  01-vhx/RTR Copper/1. Raw log/PTH/DK/Thumbs.db
+58762303837b51a904169f0acf6040111f91a684c8619c66844a0a446dd39225  74540  gốc  02-laser-microscope/2. Template/Báo cáo đo mạch.xlsx
+b4c4c1a179ed2d8b93ffdcbd6ed7dd322ed1f2f96e3b73d1d4f2f7044e0d2eab  2488  gốc  02-laser-microscope/1. Raw log/B_Plane(Point height).csv
+98167acf8257d83391651021a053731b980254fc09b0b852b2d4e8fb575bb8ae  1524  gốc  02-laser-microscope/1. Raw log/B_Profile.csv
+33dd7a17df046ac8b8a0986ce353898dc67e15b00db0206efb82aca2fbff1f97  131584  gốc  04-t-king/Format kết quả đo 10 block (CL)-OK.xls
+4134450b713f384eee21f8deb8ba147f58f7ab29bea50251a4700e24dd9e5e55  32256  gốc  04-t-king/2. Template/4M0024-757-CL SAU BOC.xls
+a8486fa84f892e1dd6a4bac4542352a2a82ee15cb843976d86886e18dbbf76e8  9341  gốc  04-t-king/1. Raw log/Book1.xlsx
+0e625a0e58e5ab4c966fa13f8f80bdd472ea06c76333ac27f30d59d8f5cdb43a  8069  gốc  06-roughness-meter/2. Template/NikonLog.csv
+4f0cc6bce432b021141a419e2bc5e68611995dd8bc250c4383bf75aac930232e  15739  gốc  06-roughness-meter/2. Template/NikonLog.xlsx
+56d7940ea175a9a96a98ab146f6bbfc41a46ac00524a0e235c178600f4a4673a  506986  gốc  06-roughness-meter/2. Template/NikonReport.xlsx
+739ab7f37f9f0a0904c4401e02778d4a1939f35c8f56f0246dcabb5dbe5e1eeb  78848  gốc  06-roughness-meter/2. Template/RoughnessLogfile.xls
+ee07f328a9136ca152d66ef7061909952bc202cdf0f53e57088f3a695b5c8702  315904  gốc  06-roughness-meter/2. Template/RoughnessReport.xls
+8b26afcc1393d578204bc116f1bceaecf02f9700ed28e0bbee67148d501af630  98192  gốc  06-roughness-meter/2. Template/RoughnessReport.xlsx
+739ab7f37f9f0a0904c4401e02778d4a1939f35c8f56f0246dcabb5dbe5e1eeb  78848  gốc  06-roughness-meter/1. Raw log/4M0024-00367-75528-OK 2 SHIFT-4D-6PT-N0.6.xls
+5d10fe2c6b4a84aa067379a1cbb23793a30eec8694638a58e20088644c1b7b0b  10530068  lược-(quá-600-KB)  07-stiffener-test/2. Template/4S0310-00002-1.xlsx
+17f47f8128f7daacda5b4b230940d6ef053f4f9f3fd2764de4e3a97158a5ce30  2759618  lược-(quá-600-KB)  07-stiffener-test/2. Template/ForceGague Report.xlsx
+5d10fe2c6b4a84aa067379a1cbb23793a30eec8694638a58e20088644c1b7b0b  10530068  lược-(quá-600-KB)  07-stiffener-test/2. Template/StiffenerTest Report.xlsx
+835b76b3cbfee5653f1f3b0feda31f39a1ca51a7c2fd4268bfb4ae8bae245498  1810  gốc  07-stiffener-test/1. Raw log/4S0310-00002-1.csv
