@@ -1,8 +1,25 @@
-# Tài liệu nguồn: LAB Test system (bản chuyển từ Excel)
+# Tài liệu nguồn: LAB Test system
 
-Thư mục này là **bản chụp nguyên trạng (snapshot)** của file concept/specification `LAB_Test_system_261013.xlsx` (31 sheet), chuyển sang Markdown để agent và team đọc, tìm kiếm và theo dõi lịch sử bằng git.
+Thư mục này là **bản chụp nguyên trạng (snapshot)** của các tài liệu nguồn của dự án, chuyển sang Markdown để agent và team đọc, tìm kiếm và theo dõi lịch sử bằng git.
 
-- **File gốc:** `LAB_Test_system_261013.xlsx` (25 561 204 byte), nhận ngày 2026-10-27.
+| Tài liệu nguồn | Vai trò trong dự án | Vị trí |
+|---|---|---|
+| `LAB_Test_system_261013.xlsx` (31 sheet) | Concept và requirement chức năng | Các file ở thư mục này (mục lục bên dưới) |
+| `Software-Quality-Assessment-Checklist_EN_Rev04_20260803.xlsx` (4 sheet, 98 tiêu chí) | Yêu cầu chất lượng / non-functional và điều kiện go-live: hệ thống chỉ được go-live khi 100% tiêu chí Bắt buộc Đạt | [quality-checklist/](quality-checklist/README.md) |
+| `design.md` ("DESIGN.md — Calm Infrastructure") | Quy tắc thiết kế giao diện (màu, chữ, component, icon, layout, responsive). **Đã phê duyệt, phiên bản 20261027 Rev.01** | [design-system/DESIGN_EN_20261027_Rev01.md](design-system/DESIGN_EN_20261027_Rev01.md) |
+| `LabTestSystem_KB_VI_20261028_Rev01.zip` và `LabTestSystem_UserGuide_VI_20261028_Rev01.xlsx` | Mô tả bản demo maker đang chạy (as-built), rà soát ngày 2026-10-28. Là tham chiếu, không phải yêu cầu | [maker-demo/](maker-demo/README.md) |
+| `ThaoTac_Logic_ReadLog-VHX.xlsx` (1 sheet, 483 195 byte), nhận ngày 2026-11-04 | Tham chiếu thao tác tạo folder/file và logic đọc logfile VHX (LogFile type VHX), ví dụ RTR Copper Plating cross-cut. Không phải yêu cầu đã chốt | [readlog/readlog-vhx.md](readlog/readlog-vhx.md) |
+| `SEEV-SSG_TestCase_Lab_Test_20261124.xlsx`, `SEEV-SSG_User_Guide__Lab_Test_System_2026.xlsx`, `SEEV-SSG_Lab_Test_System_LogicLog-20261111.xlsx`, `SEEV-SSG_HDSD_Lab_Test_System_2026_Software-1113.docx`, `SEEV-SSG_HDSD_Lab_Test_System_2026_Website-1114.docx` (đợt 1), cùng ba bản test case `20261123`, `20261125`, `20261126` và `Lab_Test_Bug_Note.xlsx` (đợt 2); nhận ngày 2026-11-28, sẽ có thêm đợt | Tài liệu maker viết cho phiên bản phần mềm hiện tại: test case, User Guide, logic logfile, hướng dẫn Service và Website. Là tham chiếu as-built, không phải yêu cầu đã chốt | [maker-docs/](maker-docs/README.md) |
+| Năm file zip `1_VHX`, `2_Laser_Microscope`, `4_T-King`, `6._Roughness_meter`, `7._Stiffener_test`, nhận ngày 2026-11-28 (đợt 3 nhóm tài liệu maker, sẽ có thêm đợt) | Mẫu logfile thô và template của các máy đo (VHX, Laser Microscope, T-King, Roughness meter kèm Nikon, Stiffener test kèm Force Gauge). Là tham chiếu thực tế để đối chiếu Result File Mapping, không phải yêu cầu đã chốt | [logfile-samples/](logfile-samples/README.md) |
+| `OPC-PE-FPC1-0003_VN-SPC_for_chemical_document_Rev002_EN_VN_.xlsx` (44 sheet, Rev.002, hiệu lực 2026-07-30), nhận ngày 2026-11-28 | Quy định quản lý SPC (Trend chart, I-MR, X-bar R, P-chart, 5 SPC rule, OCAP, danh sách tham số hóa chất và quy trình cần kiểm soát). Nguồn để quản lý SPC cho các nội dung đo của LAB | [spc/](spc/README.md) |
+
+Lưu ý về design system:
+
+- Nội dung giữ nguyên văn file `design.md` nhận ngày 2026-10-27. Chỉ có hai thay đổi: đổi tên file theo quy tắc `<Tên>_<Ngôn ngữ>_<YYYYMMDD>_Rev<xx>`, và thêm dòng `Version / Status` dưới tiêu đề. Chủ dự án xác nhận ngày 2026-10-27 rằng tài liệu đã được phê duyệt, phiên bản 20261027 Rev.01 (đáp ứng yêu cầu "được phê duyệt, có số phiên bản" của tiêu chí E19).
+- Sự phê duyệt áp dụng cho toàn bộ file, kể cả các phần ghi **[Derived]** (component, spacing, elevation, responsive).
+- Bản sửa đổi sau phải tăng số Rev và đổi tên file tương ứng.
+
+- **File gốc của concept/requirement:** `LAB_Test_system_261013.xlsx` (25 561 204 byte), nhận ngày 2026-10-27.
 - **Ngày chuyển đổi:** 2026-10-27.
 - **Quy ước sử dụng:** không sửa nội dung trong thư mục này. Quyết định, thuật ngữ và spec mới ghi vào `GLOSSARY.md`, `docs/adr/` và spec/issue trên GitHub, rồi trỏ ngược về đây làm nguồn. Nếu file Excel ra bản mới, chuyển đổi lại thành một commit riêng để `git diff` thấy được thay đổi.
 

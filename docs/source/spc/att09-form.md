@@ -1,0 +1,42 @@
+# Attach 9: form record review X-bar R cho Etching (sheet `at09`)
+
+Nguồn: `OPC-PE-FPC1-0003_VN-SPC_for_chemical_document_Rev002_EN_VN_.xlsx` (Doc code OPC-PE-FPC1-0003, Rev.002, Effect. Date 2026-07-30), sheet `at09`. Chuyển nguyên trạng, không sửa nội dung.
+
+- `A2` Form record check Xbar-R Etching process
+- `B3` Hướng dẫn cách ghi chép history
+- `B4` 1. Lấy giá trị target và giá trị trung bình của độ rộng mạch ,impedance sau Etching , impedance sau PI điền vào format
+- `B5` 2. Check nội dung judge (OK/NG)  :
+- `C6` Nếu OK : Không cần thay đổi điều kiện Etching .
+- `C7` Nếu NG : Điều tra và xem xét thay đổi điều kiện .
+- `A8` Item………
+- `A9` Date; `B9` Độ rộng mạch Top (VHX); `F9` Độ rộng mạch Bottom (Cross cut); `J9` Impedance sau Etching; `N9` Impedance sau PI; `R9` Todolist; `S9` DRI
+- `B10` Target; `C10` Giá trị trung bình; `D10` Sai khác<br>(Chuẩn ≤3%); `E10` Judge (OK/NG); `F10` Target; `G10` Giá trị trung bình; `H10` Sai khác<br>(Chuẩn ≤3%); `I10` Judge (OK/NG); `J10` Target; `K10` Giá trị trung bình; `L10` Sai khác<br>(Chuẩn ≤3%); `M10` Judge (OK/NG); `N10` Target; `O10` Giá trị trung bình; `P10` Sai khác<br>(Chuẩn ≤2%); `Q10` Judge (OK/NG)
+- `A11` 2020-05-12; `B11` 34; `C11` 33; `D11` 0.0294117647; `E11` OK; `F11` 36; `G11` 38; `H11` 0.0555555556; `I11` NG; `J11` 123; `K11` 120; `L11` 0.0243902439; `M11` OK; `N11` 90; `O11` 89; `P11` 0.0111111111; `Q11` OK
+- `D12` #DIV/0!; `E12` #DIV/0!; `H12` #DIV/0!; `I12` #DIV/0!; `L12` #DIV/0!; `M12` #DIV/0!; `P12` #DIV/0!; `Q12` #DIV/0!
+- `D13` #DIV/0!; `E13` #DIV/0!; `H13` #DIV/0!; `I13` #DIV/0!; `L13` #DIV/0!; `M13` #DIV/0!; `P13` #DIV/0!; `Q13` #DIV/0!
+- `D14` #DIV/0!; `E14` #DIV/0!; `H14` #DIV/0!; `I14` #DIV/0!; `L14` #DIV/0!; `M14` #DIV/0!; `P14` #DIV/0!; `Q14` #DIV/0!
+- `D15` #DIV/0!; `E15` #DIV/0!; `H15` #DIV/0!; `I15` #DIV/0!; `L15` #DIV/0!; `M15` #DIV/0!; `P15` #DIV/0!; `Q15` #DIV/0!
+- `D16` #DIV/0!; `E16` #DIV/0!; `H16` #DIV/0!; `I16` #DIV/0!; `L16` #DIV/0!; `M16` #DIV/0!; `P16` #DIV/0!; `Q16` #DIV/0!
+- `D17` #DIV/0!; `E17` #DIV/0!; `H17` #DIV/0!; `I17` #DIV/0!; `L17` #DIV/0!; `M17` #DIV/0!; `P17` #DIV/0!; `Q17` #DIV/0!
+- `D18` #DIV/0!; `E18` #DIV/0!; `H18` #DIV/0!; `I18` #DIV/0!; `L18` #DIV/0!; `M18` #DIV/0!; `P18` #DIV/0!; `Q18` #DIV/0!
+- `D19` #DIV/0!; `E19` #DIV/0!; `H19` #DIV/0!; `I19` #DIV/0!; `L19` #DIV/0!; `M19` #DIV/0!; `P19` #DIV/0!; `Q19` #DIV/0!
+- `D20` #DIV/0!; `E20` #DIV/0!; `H20` #DIV/0!; `I20` #DIV/0!; `L20` #DIV/0!; `M20` #DIV/0!; `P20` #DIV/0!; `Q20` #DIV/0!
+- `D21` #DIV/0!; `E21` #DIV/0!; `H21` #DIV/0!; `I21` #DIV/0!; `L21` #DIV/0!; `M21` #DIV/0!; `P21` #DIV/0!; `Q21` #DIV/0!
+- `D22` #DIV/0!; `E22` #DIV/0!; `H22` #DIV/0!; `I22` #DIV/0!; `L22` #DIV/0!; `M22` #DIV/0!; `P22` #DIV/0!; `Q22` #DIV/0!
+- `D23` #DIV/0!; `E23` #DIV/0!; `H23` #DIV/0!; `I23` #DIV/0!; `L23` #DIV/0!; `M23` #DIV/0!; `P23` #DIV/0!; `Q23` #DIV/0!
+- `D24` #DIV/0!; `E24` #DIV/0!; `H24` #DIV/0!; `I24` #DIV/0!; `L24` #DIV/0!; `M24` #DIV/0!; `P24` #DIV/0!; `Q24` #DIV/0!
+- `D25` #DIV/0!; `E25` #DIV/0!; `H25` #DIV/0!; `I25` #DIV/0!; `L25` #DIV/0!; `M25` #DIV/0!; `P25` #DIV/0!; `Q25` #DIV/0!
+- `D26` #DIV/0!; `E26` #DIV/0!; `H26` #DIV/0!; `I26` #DIV/0!; `L26` #DIV/0!; `M26` #DIV/0!; `P26` #DIV/0!; `Q26` #DIV/0!
+- `D27` #DIV/0!; `E27` #DIV/0!; `H27` #DIV/0!; `I27` #DIV/0!; `L27` #DIV/0!; `M27` #DIV/0!; `P27` #DIV/0!; `Q27` #DIV/0!
+- `D28` #DIV/0!; `E28` #DIV/0!; `H28` #DIV/0!; `I28` #DIV/0!; `L28` #DIV/0!; `M28` #DIV/0!; `P28` #DIV/0!; `Q28` #DIV/0!
+- `D29` #DIV/0!; `E29` #DIV/0!; `H29` #DIV/0!; `I29` #DIV/0!; `L29` #DIV/0!; `M29` #DIV/0!; `P29` #DIV/0!; `Q29` #DIV/0!
+- `D30` #DIV/0!; `E30` #DIV/0!; `H30` #DIV/0!; `I30` #DIV/0!; `L30` #DIV/0!; `M30` #DIV/0!; `P30` #DIV/0!; `Q30` #DIV/0!
+- `D31` #DIV/0!; `E31` #DIV/0!; `H31` #DIV/0!; `I31` #DIV/0!; `L31` #DIV/0!; `M31` #DIV/0!; `P31` #DIV/0!; `Q31` #DIV/0!
+- `D32` #DIV/0!; `E32` #DIV/0!; `H32` #DIV/0!; `I32` #DIV/0!; `L32` #DIV/0!; `M32` #DIV/0!; `P32` #DIV/0!; `Q32` #DIV/0!
+- `D33` #DIV/0!; `E33` #DIV/0!; `H33` #DIV/0!; `I33` #DIV/0!; `L33` #DIV/0!; `M33` #DIV/0!; `P33` #DIV/0!; `Q33` #DIV/0!
+- `D34` #DIV/0!; `E34` #DIV/0!; `H34` #DIV/0!; `I34` #DIV/0!; `L34` #DIV/0!; `M34` #DIV/0!; `P34` #DIV/0!; `Q34` #DIV/0!
+- `D35` #DIV/0!; `E35` #DIV/0!; `H35` #DIV/0!; `I35` #DIV/0!; `L35` #DIV/0!; `M35` #DIV/0!; `P35` #DIV/0!; `Q35` #DIV/0!
+- `D36` #DIV/0!; `E36` #DIV/0!; `H36` #DIV/0!; `I36` #DIV/0!; `L36` #DIV/0!; `M36` #DIV/0!; `P36` #DIV/0!; `Q36` #DIV/0!
+- `D37` #DIV/0!; `E37` #DIV/0!; `H37` #DIV/0!; `I37` #DIV/0!; `L37` #DIV/0!; `M37` #DIV/0!; `P37` #DIV/0!; `Q37` #DIV/0!
+- `D38` #DIV/0!; `E38` #DIV/0!; `H38` #DIV/0!; `I38` #DIV/0!; `L38` #DIV/0!; `M38` #DIV/0!; `P38` #DIV/0!; `Q38` #DIV/0!
+- `R39` OPC-PE-FPC1-0003-009-Rev001
